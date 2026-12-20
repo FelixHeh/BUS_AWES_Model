@@ -3,4 +3,4 @@ This repository holds a simplyfied model to investigate the behavior of a buoyan
 
 # Documentation
 - There is no Documentation of the Code beside some comments in the code right now. Please review the code before usage. 
-- Data paths are all relative right now. If you want to use the code model download everything into the same folder as your Data
+- Data paths are all relative right now. If you want to use the code model, download everything into the same folder as your Data
